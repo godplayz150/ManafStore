@@ -1,0 +1,18 @@
+# NightMCBridge Configuration
+api-url: "YOUR_NIGHTMC_SITE_URL"
+plugin-token: "PASTE_YOUR_SECRET_TOKEN_HERE"
+gamemode: "lifesteal"
+
+poll-interval-seconds: 5
+stats-sync-seconds: 15
+
+allowed-command-prefixes:
+  - "lp "
+  - "crates "
+  - "points "
+  - "eco "
+  - "give "
+
+online-only-prefixes:
+  - "crates "
+  - "give "

@@ -1,0 +1,12 @@
+name: NightMCBridge
+version: '1.0.0'
+main: fun.nightmc.bridge.NightMCBridge
+api-version: '1.21'
+commands:
+  nightmc:
+    description: NightMC bridge commands
+    usage: /nightmc <link|claim|status|reload>
+permissions:
+  nightmc.admin:
+    description: Admin permission for NightMCBridge
+    default: op
